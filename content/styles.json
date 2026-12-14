@@ -1,0 +1,1249 @@
+{
+  "hair": [
+    {
+      "id": "hair-01",
+      "title": "空气刘海锁骨直发",
+      "color": "黑茶色",
+      "desc": "轻薄空气刘海加锁骨长度层次直发，柔和脸部线条，日常好打理。",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "鹅蛋脸",
+          "方脸",
+          "心形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "通勤",
+          "清新"
+        ],
+        "hairLengths": [
+          "中",
+          "长"
+        ]
+      },
+      "techNotes": [
+        "层次落在锁骨上方 1-2cm，避免厚重",
+        "刘海中间略短、两侧渐长修饰颧骨",
+        "黑茶色 5-6 度，无需漂发"
+      ],
+      "tryonPrompt": "齐肩锁骨长度的层次直发，轻薄空气刘海，发色为自然黑茶色，发丝柔顺有光泽",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with an oval face, shoulder-length layered straight black-brown hair with wispy air bangs, front view, soft neutral studio background, natural light, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-01.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-02",
+      "title": "法式层次中长发",
+      "color": "雾感奶茶棕",
+      "desc": "法式层次配奶茶棕发色，轻盈蓬松，拉长比例又显气色。",
+      "tags": {
+        "faceShapes": [
+          "长脸",
+          "鹅蛋脸",
+          "心形脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "知性",
+          "法式"
+        ],
+        "hairLengths": [
+          "中",
+          "长"
+        ]
+      },
+      "techNotes": [
+        "脸侧高层次从颧骨下方开始",
+        "发尾内扣外翻交替，增加空气感",
+        "奶茶棕 7 度，需褪色一次"
+      ],
+      "tryonPrompt": "法式中长层次发，发尾轻盈微卷，雾感奶茶棕色，蓬松自然",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with a long oval face, French layered medium-long hair in misty milk tea brown, soft waves at ends, front view, soft neutral studio background, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-02.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-03",
+      "title": "一刀切波波头",
+      "color": "冷灰棕",
+      "desc": "齐下巴一刀切波波头，冷灰棕发色，干净利落显个性。",
+      "tags": {
+        "faceShapes": [
+          "长脸",
+          "鹅蛋脸",
+          "菱形脸",
+          "心形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "利落",
+          "现代"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "发尾齐平在下巴线下 1cm",
+        "保留内层厚度避免贴头皮",
+        "冷灰棕 8 度，注意发根补色"
+      ],
+      "tryonPrompt": "齐下巴一刀切短发波波头，发尾平齐，冷灰棕色，干净利落",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with an oval face, sleek chin-length blunt bob haircut, cool ash brown hair, front view, neutral gray studio backdrop, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-03.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-04",
+      "title": "韩式大波浪长发",
+      "color": "焦糖棕",
+      "desc": "大波浪 S 卷修饰下颌与颧骨，焦糖棕显白有氛围感。",
+      "tags": {
+        "faceShapes": [
+          "方脸",
+          "圆脸",
+          "菱形脸",
+          "鹅蛋脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "性感",
+          "浪漫"
+        ],
+        "hairLengths": [
+          "长"
+        ]
+      },
+      "techNotes": [
+        "大卷从颧骨以下开始，S 型波浪",
+        "八字刘海分开修饰颧骨",
+        "焦糖棕 6-7 度，配合同色眉"
+      ],
+      "tryonPrompt": "韩式大波浪长卷发，S 型波浪，焦糖棕色，蓬松柔顺",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with a square face, long voluminous Korean-style big wavy hair in caramel brown, front view, soft studio light, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-04.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-05",
+      "title": "日系狼尾层次短发",
+      "color": "自然黑",
+      "desc": "上短下长的狼尾层次，清爽有少年感，自然黑最耐看。",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "心形脸",
+          "菱形脸",
+          "长脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "少年感",
+          "个性"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "头顶保留蓬松度，后颈留长",
+        "鬓角修出利落线条",
+        "自然黑即可，无需染发"
+      ],
+      "tryonPrompt": "日系狼尾层次短发，上短下长，自然黑发色，清爽有少年感",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with an oval face, Japanese wolf-cut layered short hair, natural black, piecey texture, front view, neutral studio background, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-05.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-06",
+      "title": "中分八字刘海大卷",
+      "color": "玫瑰茶棕",
+      "desc": "中分八字刘海露出额头比例，玫瑰茶棕发色温柔提气色。",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "方脸",
+          "长脸",
+          "鹅蛋脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "氛围感",
+          "温柔",
+          "成熟"
+        ],
+        "hairLengths": [
+          "中",
+          "长"
+        ]
+      },
+      "techNotes": [
+        "八字刘海长度到颧骨下方",
+        "中分处发根做蓬松",
+        "玫瑰茶棕 6 度，偏红调"
+      ],
+      "tryonPrompt": "中分八字刘海，中长发大卷，玫瑰茶棕色，发根蓬松",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with a round face, center-parted curtain bangs, medium-long big waves, rose tea brown hair, front view, neutral studio background, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-06.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-07",
+      "title": "低层次齐肩发",
+      "color": "暖亚麻色",
+      "desc": "低层次齐肩发，暖亚麻色提亮肤色，通勤百搭不挑人。",
+      "tags": {
+        "faceShapes": [
+          "长脸",
+          "鹅蛋脸",
+          "心形脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "通勤",
+          "简约"
+        ],
+        "hairLengths": [
+          "中"
+        ]
+      },
+      "techNotes": [
+        "低层次减少毛躁感",
+        "发尾微内扣",
+        "暖亚麻 7 度，注意控黄"
+      ],
+      "tryonPrompt": "低层次齐肩中发，发尾自然微内扣，暖亚麻色，温柔通勤风",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with a long oval face, low-layered shoulder-length hair, warm ash linen brown hair, soft inward ends, front view, neutral studio background, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-07.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-08",
+      "title": "蓬松羊毛卷中长发",
+      "color": "栗棕色",
+      "desc": "细密羊毛卷从发根蓬松，栗棕色显发量，复古又元气。",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "心形脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "复古",
+          "元气",
+          "甜美"
+        ],
+        "hairLengths": [
+          "中",
+          "长"
+        ]
+      },
+      "techNotes": [
+        "小卷从发根开始，冷烫更持久",
+        "两侧卷度略收，避免显脸宽",
+        "栗棕 5 度，无需漂发"
+      ],
+      "tryonPrompt": "蓬松羊毛卷中长发，细密小卷，栗棕色，复古元气",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian woman with a heart-shaped face, medium-long fluffy wool-curl hair, chestnut brown, dense small curls, front view, neutral studio background, realistic photography, 85mm portrait, no text, no watermark",
+      "image": "/styles/hair/hair-08.jpg",
+      "audience": "female"
+    },
+    {
+      "id": "hair-m-01",
+      "title": "清爽渐变寸头",
+      "color": "自然黑",
+      "desc": "两侧渐变推短，顶部保留短寸长度，干净利落、显精神，适合日常通勤。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "方脸",
+          "鹅蛋脸",
+          "长脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "利落",
+          "酷飒",
+          "简约"
+        ],
+        "hairLengths": [
+          "短"
+        ]
+      },
+      "techNotes": [
+        "两侧由下向上做渐变",
+        "顶部保留 6-10mm 短寸",
+        "按头型调整渐变高度"
+      ],
+      "tryonPrompt": "男士清爽渐变寸头，两侧渐变推短，顶部短寸，自然黑发色，发际线自然清晰",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with a square face, clean skin fade buzz cut, short cropped top, natural black hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-01.jpg"
+    },
+    {
+      "id": "hair-m-02",
+      "title": "美式前刺短发",
+      "color": "自然黑",
+      "desc": "顶部抓出向前纹理，两侧利落推短，动感有型，适合轮廓清晰的脸型。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "方脸",
+          "鹅蛋脸",
+          "长脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "现代",
+          "少年感"
+        ],
+        "hairLengths": [
+          "短"
+        ]
+      },
+      "techNotes": [
+        "两侧与后部推短",
+        "顶部长度约 4-6cm，向前抓出纹理",
+        "日常用哑光发泥定型"
+      ],
+      "tryonPrompt": "男士美式前刺短发，两侧推短，顶部向前抓出纹理和微刺感，自然黑发色",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with an oval face, spiky textured short hair brushed forward, short faded sides, natural black hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-02.jpg"
+    },
+    {
+      "id": "hair-m-03",
+      "title": "侧分背头",
+      "color": "深棕黑",
+      "desc": "侧分线条清晰，顶部向后侧方梳理，成熟干练又显气场。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "方脸",
+          "鹅蛋脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "成熟",
+          "通勤",
+          "知性",
+          "现代"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "两侧干净推短",
+        "三七分线清晰，顶部向后侧梳",
+        "使用哑光发泥或发油定型"
+      ],
+      "tryonPrompt": "男士三七侧分背头，两侧干净推短，顶部向后侧方梳理，深棕黑发色，哑光质感",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with a square face, side-parted slicked-back short hair, short clean sides, dark brown-black hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-03.jpg"
+    },
+    {
+      "id": "hair-m-04",
+      "title": "法式短碎发",
+      "color": "黑茶色",
+      "desc": "短碎层次带自然纹理，轻薄刘海可自然分开，清爽不挑人、日常好打理。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "圆脸",
+          "心形脸",
+          "方脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "清新",
+          "温柔",
+          "少年感",
+          "简约"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "顶部剪出短碎层次",
+        "两侧自然收短不过度推光",
+        "轻薄刘海自然分开"
+      ],
+      "tryonPrompt": "男士法式短碎发，短碎层次，自然纹理，轻薄刘海自然分开，黑茶色发色",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with an oval face, French crop short textured hair, short layered fringe, natural black-brown hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-04.jpg"
+    },
+    {
+      "id": "hair-m-05",
+      "title": "微分碎盖",
+      "color": "自然黑",
+      "desc": "轻薄碎刘海微微分开露出部分额头，两侧收干净，少年感与利落感兼具。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "圆脸",
+          "心形脸",
+          "长脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "少年感",
+          "清新",
+          "现代"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "顶部保留轻薄碎刘海",
+        "刘海微分露出部分额头",
+        "两侧收短贴合头型"
+      ],
+      "tryonPrompt": "男士微分碎盖短发，轻薄碎刘海微微分开露出部分额头，两侧收干净，自然黑发色",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with a round face, textured crop haircut with parted wispy fringe, clean short sides, natural black hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-05.jpg"
+    },
+    {
+      "id": "hair-m-06",
+      "title": "纹理烫短发",
+      "color": "深棕色",
+      "desc": "顶部纹理烫增加蓬松度，柔和面部线条，显发量又自然。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "方脸",
+          "菱形脸",
+          "长脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "现代",
+          "知性"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "顶部做自然纹理烫",
+        "两侧渐变推短",
+        "发色深棕、低温定型"
+      ],
+      "tryonPrompt": "男士纹理烫短发，顶部自然蓬松纹理，两侧渐变推短，深棕色发色",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with a square face, textured perm short hair with soft volume on top, faded sides, dark brown hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-06.jpg"
+    },
+    {
+      "id": "hair-m-07",
+      "title": "男士狼尾中短发",
+      "color": "自然黑",
+      "desc": "上短下长的层次狼尾，利落中带个性，后颈留出自然层次。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "长脸",
+          "菱形脸",
+          "方脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "氛围感",
+          "少年感"
+        ],
+        "hairLengths": [
+          "短",
+          "中"
+        ]
+      },
+      "techNotes": [
+        "两侧与顶部剪短",
+        "后颈发尾保留中短长度",
+        "层次自然衔接、不贴头皮"
+      ],
+      "tryonPrompt": "男士层次狼尾中短发，上短下长，后颈发尾略长，两侧清爽，自然黑发色",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with an oval face, layered wolf-cut medium-short hair, shorter top and sides, longer nape, natural black hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-07.jpg"
+    },
+    {
+      "id": "hair-m-08",
+      "title": "男士三七分中长发",
+      "color": "深棕色",
+      "desc": "三七分中长发自然垂落，柔和修饰脸型，文艺松弛、适合偏长脸型。",
+      "audience": "male",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "长脸",
+          "菱形脸",
+          "方脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "知性",
+          "温柔",
+          "简约",
+          "氛围感"
+        ],
+        "hairLengths": [
+          "中",
+          "长"
+        ]
+      },
+      "techNotes": [
+        "三七分线自然",
+        "中长发保持层次、避免厚重",
+        "两侧留自然鬓角"
+      ],
+      "tryonPrompt": "男士三七分中长发，自然垂落有层次，两侧留出自然鬓角，深棕色发色，直发自然",
+      "genPrompt": "Professional hair salon reference photo: a young East Asian man with an oval face, side-parted medium-long straight layered hair, natural sideburns, dark brown hair, front view, neutral studio background, soft natural lighting, high detail, realistic photography, no text, no watermark",
+      "image": "/styles/hair/hair-m-08.jpg"
+    }
+  ],
+  "nail": [
+    {
+      "id": "nail-01",
+      "title": "雾霾蓝猫眼方圆甲",
+      "color": "雾霾蓝",
+      "desc": "雾霾蓝猫眼光泽，方圆甲型显手长，低调又高级。",
+      "tags": {
+        "handShapes": [
+          "纤长",
+          "匀称",
+          "骨感"
+        ],
+        "fingerLengths": [
+          "中",
+          "长"
+        ],
+        "nailBeds": [
+          "修长",
+          "适中"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性"
+        ],
+        "vibes": [
+          "通勤",
+          "高级",
+          "简约"
+        ]
+      },
+      "techNotes": [
+        "甲型修成圆角方形，长度约 2-3mm",
+        "猫眼磁铁斜向吸出光带",
+        "底色用雾霾蓝两遍，封层加固"
+      ],
+      "tryonPrompt": "方圆甲型，雾霾蓝色猫眼美甲，斜向光带，长度 2-3mm，精致光泽",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman with natural slender fingers, short square-round nails painted dusty blue cat-eye gel polish with a diagonal shimmer band, soft neutral background, natural light, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-01.jpg"
+    },
+    {
+      "id": "nail-02",
+      "title": "奶油白法式短甲",
+      "color": "奶油白",
+      "desc": "奶油白底色配极细法式边，短指甲也干净精致。",
+      "tags": {
+        "handShapes": [
+          "圆润",
+          "匀称",
+          "纤长"
+        ],
+        "fingerLengths": [
+          "短",
+          "中"
+        ],
+        "nailBeds": [
+          "短小",
+          "适中"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性",
+          "冷调"
+        ],
+        "vibes": [
+          "干净",
+          "通勤",
+          "温柔"
+        ]
+      },
+      "techNotes": [
+        "修短至自然游离缘 1mm",
+        "法式边用细笔拉出 0.5mm 白线",
+        "奶油白一层，保持通透感"
+      ],
+      "tryonPrompt": "短圆甲型，奶油白底色极细法式边，干净通透，长度 1-2mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, short round nails with creamy white base and thin French tip line, clean minimal look, soft neutral background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-02.jpg"
+    },
+    {
+      "id": "nail-03",
+      "title": "裸粉渐变杏仁甲",
+      "color": "裸粉色",
+      "desc": "裸粉渐变从甲根到指尖晕染，杏仁甲型视觉拉长手指。",
+      "tags": {
+        "handShapes": [
+          "圆润",
+          "纤长",
+          "匀称"
+        ],
+        "fingerLengths": [
+          "短",
+          "中"
+        ],
+        "nailBeds": [
+          "短小",
+          "适中"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性",
+          "冷调"
+        ],
+        "vibes": [
+          "显长",
+          "温柔",
+          "通勤"
+        ]
+      },
+      "techNotes": [
+        "甲型修成杏仁形，长度留 3-4mm",
+        "裸粉用海绵从指尖向甲根晕染",
+        "保持甲面轻薄不堆积"
+      ],
+      "tryonPrompt": "杏仁甲型，裸粉色渐变美甲，从甲根到指尖柔和晕染，长度 3-4mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, almond-shaped nails with nude pink ombre gradient, elegant and elongating, soft neutral background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-03.jpg"
+    },
+    {
+      "id": "nail-04",
+      "title": "复古酒红金边短甲",
+      "color": "酒红色",
+      "desc": "酒红底色描一圈细金边，复古显白，短甲也能压得住。",
+      "tags": {
+        "handShapes": [
+          "匀称",
+          "纤长",
+          "圆润"
+        ],
+        "fingerLengths": [
+          "短",
+          "中"
+        ],
+        "nailBeds": [
+          "短小",
+          "适中"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "复古",
+          "显白",
+          "成熟"
+        ]
+      },
+      "techNotes": [
+        "修短圆角，留 1-2mm",
+        "酒红两层饱和，金边用拉线笔",
+        "封层后甲缘涂营养油"
+      ],
+      "tryonPrompt": "短圆甲型，复古酒红色美甲，指甲边缘一圈细金色描边，长度 1-2mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, short rounded nails in deep burgundy red with a thin gold rim line, vintage elegant look, neutral background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-04.jpg"
+    },
+    {
+      "id": "nail-05",
+      "title": "透明底细闪碎钻甲",
+      "color": "透明细闪",
+      "desc": "透明底细闪加几颗碎钻，指尖清透灵动，日常不夸张。",
+      "tags": {
+        "handShapes": [
+          "圆润",
+          "匀称",
+          "纤长"
+        ],
+        "fingerLengths": [
+          "短",
+          "中",
+          "长"
+        ],
+        "nailBeds": [
+          "短小",
+          "适中"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性",
+          "暖调"
+        ],
+        "vibes": [
+          "甜美",
+          "清透",
+          "日常"
+        ]
+      },
+      "techNotes": [
+        "透明底胶薄涂两层",
+        "细闪集中在指尖，碎钻点缀无名指",
+        "碎钻用粘钻胶固定并封边"
+      ],
+      "tryonPrompt": "透明底细闪美甲，指尖点缀细闪和少量碎钻，短圆甲型，清透日常",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, short rounded transparent jelly nails with fine shimmer and tiny rhinestones, clean bright background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-05.jpg"
+    },
+    {
+      "id": "nail-06",
+      "title": "莫兰迪绿奶咖跳色甲",
+      "color": "莫兰迪绿",
+      "desc": "莫兰迪绿与奶咖色跳色，低饱和配色文艺又高级。",
+      "tags": {
+        "handShapes": [
+          "纤长",
+          "匀称",
+          "骨感"
+        ],
+        "fingerLengths": [
+          "中",
+          "长"
+        ],
+        "nailBeds": [
+          "适中",
+          "修长"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "文艺",
+          "清新",
+          "高级"
+        ]
+      },
+      "techNotes": [
+        "单指跳色，绿与奶咖各半",
+        "颜色选低饱和灰调",
+        "甲面做哑光或亮面统一选择"
+      ],
+      "tryonPrompt": "莫兰迪绿色与奶咖色跳色美甲，方圆甲型，低饱和文艺配色，长度 2-3mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, square-round nails with muted sage green and milky coffee color blocking, Morandi palette, neutral background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-06.jpg"
+    },
+    {
+      "id": "nail-07",
+      "title": "黑银金属风尖甲",
+      "color": "黑色",
+      "desc": "黑色打底配银色镜面线条，尖甲型气场全开。",
+      "tags": {
+        "handShapes": [
+          "骨感",
+          "纤长",
+          "匀称"
+        ],
+        "fingerLengths": [
+          "长",
+          "中"
+        ],
+        "nailBeds": [
+          "修长",
+          "适中"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "个性",
+          "前卫"
+        ]
+      },
+      "techNotes": [
+        "尖甲长度 4-5mm，注意强度加固",
+        "银色镜面胶画几何线条",
+        "黑色两层饱和，金属边用封层封牢"
+      ],
+      "tryonPrompt": "黑色尖甲，银色镜面金属线条装饰，酷飒前卫，长度 4-5mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, long stiletto nails in black with silver chrome metallic lines, edgy cool style, dark neutral background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-07.jpg"
+    },
+    {
+      "id": "nail-08",
+      "title": "粉色珍珠立体花美甲",
+      "color": "裸粉色",
+      "desc": "裸粉渐变搭配立体珍珠花朵，温柔精致，约会首选。",
+      "tags": {
+        "handShapes": [
+          "圆润",
+          "匀称",
+          "纤长"
+        ],
+        "fingerLengths": [
+          "短",
+          "中"
+        ],
+        "nailBeds": [
+          "适中",
+          "短小"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性",
+          "暖调"
+        ],
+        "vibes": [
+          "甜美",
+          "约会",
+          "精致"
+        ]
+      },
+      "techNotes": [
+        "裸粉做底，粉调渐变",
+        "立体花朵用雕花胶堆出层次",
+        "珍珠点缀花心，注意牢固度"
+      ],
+      "tryonPrompt": "裸粉色底色，指尖立体珍珠花朵装饰，甜美精致，方圆甲型，长度 2-3mm",
+      "genPrompt": "Nail salon reference photo: close-up of the hand of a young East Asian woman, square-round nails with nude pink base and 3D pearl flower nail art, soft bright background, realistic macro photography, no text, no watermark",
+      "image": "/styles/nail/nail-08.jpg"
+    }
+  ],
+  "makeup": [
+    {
+      "id": "makeup-01",
+      "title": "清透伪素颜水光妆",
+      "color": "裸粉色",
+      "desc": "清透底妆加自然眉眼，保留原生肤感，像没化妆却更好看。",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "鹅蛋脸",
+          "长脸",
+          "方脸",
+          "心形脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "通勤",
+          "清新",
+          "温柔"
+        ],
+        "eyeShapes": [
+          "单眼皮",
+          "双眼皮",
+          "内双",
+          "肿眼泡"
+        ],
+        "skinTypes": [
+          "干性",
+          "混合性",
+          "中性",
+          "油性"
+        ]
+      },
+      "techNotes": [
+        "底妆薄透，重点遮瑕黑眼圈",
+        "眉毛顺着毛流填补空隙",
+        "水光唇釉薄涂，腮红少量提气色"
+      ],
+      "tryonPrompt": "清透伪素颜水光妆：轻薄通透底妆，自然毛流眉，淡杏色眼影，水光裸粉唇釉，轻微腮红",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman with an oval face, clean no-makeup makeup look, dewy skin, natural brows, soft nude pink glossy lips, front view, soft studio light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-01.jpg"
+    },
+    {
+      "id": "makeup-02",
+      "title": "蜜桃元气少女妆",
+      "color": "蜜桃色",
+      "desc": "蜜桃色腮红扫过苹果肌，眼尾加一点粉调，元气减龄。",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "鹅蛋脸",
+          "心形脸",
+          "菱形脸",
+          "长脸",
+          "方脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "元气",
+          "甜美",
+          "约会"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双",
+          "单眼皮",
+          "肿眼泡"
+        ],
+        "skinTypes": [
+          "干性",
+          "混合性",
+          "中性"
+        ]
+      },
+      "techNotes": [
+        "蜜桃腮红大面积晕染苹果肌",
+        "眼尾用粉棕拉长 2-3mm",
+        "唇部选蜜桃色水光质地"
+      ],
+      "tryonPrompt": "蜜桃元气少女妆：蜜桃色腮红，粉棕眼影眼尾加深拉长，蜜桃水光唇，清新元气",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman with a round face, peachy youthful makeup, peach blush, pink-brown eyeshadow, glossy peach lips, front view, soft bright light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-02.jpg"
+    },
+    {
+      "id": "makeup-03",
+      "title": "高级雾面大地妆",
+      "color": "大地色",
+      "desc": "雾面底妆与大地色眼窝，轮廓利落，知性耐看。",
+      "tags": {
+        "faceShapes": [
+          "方脸",
+          "菱形脸",
+          "长脸",
+          "鹅蛋脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "知性",
+          "高级",
+          "通勤",
+          "酷"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双",
+          "单眼皮"
+        ],
+        "skinTypes": [
+          "油性",
+          "混合性",
+          "中性"
+        ]
+      },
+      "techNotes": [
+        "底妆选择雾面质地，注意鼻翼定妆",
+        "大地色眼影加深眼窝",
+        "眉峰明显，修出利落眉形"
+      ],
+      "tryonPrompt": "高级雾面大地妆：雾面底妆，大地色眼窝眼影，利落挑眉，哑光裸棕唇",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman with an angular face, matte sophisticated earth-tone makeup, bronzed eyeshadow, defined brows, matte nude brown lips, front view, studio lighting, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-03.jpg"
+    },
+    {
+      "id": "makeup-04",
+      "title": "玫瑰红茶氛围妆",
+      "color": "玫瑰红茶色",
+      "desc": "玫瑰棕色眼影晕染下眼尾，红茶色唇妆，温柔有氛围。",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "心形脸",
+          "圆脸",
+          "长脸",
+          "方脸",
+          "菱形脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性"
+        ],
+        "vibes": [
+          "温柔",
+          "氛围感",
+          "约会"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双",
+          "单眼皮",
+          "肿眼泡"
+        ],
+        "skinTypes": [
+          "中性",
+          "干性",
+          "混合性"
+        ]
+      },
+      "techNotes": [
+        "玫瑰棕眼影小范围晕染下眼尾",
+        "睫毛根根分明不结块",
+        "红茶色唇妆用唇线笔描边"
+      ],
+      "tryonPrompt": "玫瑰红茶氛围妆：玫瑰棕色眼影晕染，根根分明睫毛，红茶色唇妆，温柔氛围感",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman, rose black-tea atmospheric makeup, rose-brown eyeshadow, defined lashes, red-tea lips, front view, soft warm light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-04.jpg"
+    },
+    {
+      "id": "makeup-05",
+      "title": "冷调烟熏夜场妆",
+      "color": "冷灰黑色",
+      "desc": "冷调灰黑烟熏配裸色唇，夜晚气场拉满。",
+      "tags": {
+        "faceShapes": [
+          "菱形脸",
+          "鹅蛋脸",
+          "方脸",
+          "长脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "中性"
+        ],
+        "vibes": [
+          "酷飒",
+          "个性",
+          "夜场"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双"
+        ],
+        "skinTypes": [
+          "油性",
+          "混合性",
+          "中性"
+        ]
+      },
+      "techNotes": [
+        "眼影从睫毛根部向外渐层晕染",
+        "下眼睑带到 1/3 即可",
+        "唇部用裸色减弱，突出眼妆"
+      ],
+      "tryonPrompt": "冷调烟熏夜场妆：灰黑色烟熏眼妆，下眼线晕染，裸色唇，酷飒气质",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman, cool-toned smokey eye makeup, grey-black eyeshadow, nude lips, edgy night look, front view, dramatic studio light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-05.jpg"
+    },
+    {
+      "id": "makeup-06",
+      "title": "港风复古红唇妆",
+      "color": "正红色",
+      "desc": "微挑柳叶眉配正红唇，复古港风，明艳大方。",
+      "tags": {
+        "faceShapes": [
+          "方脸",
+          "鹅蛋脸",
+          "菱形脸",
+          "长脸",
+          "圆脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "复古",
+          "明艳",
+          "成熟"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双",
+          "单眼皮"
+        ],
+        "skinTypes": [
+          "中性",
+          "干性",
+          "混合性",
+          "油性"
+        ]
+      },
+      "techNotes": [
+        "眉毛拉长、眉峰微挑",
+        "眼线眼尾平拉，放大双眼",
+        "正红唇色，唇线清晰饱满"
+      ],
+      "tryonPrompt": "港风复古红唇妆：微挑柳叶眉，眼尾平拉眼线，正红色饱满红唇，明艳复古",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman, retro Hong Kong style makeup, softly arched brows, winged liner, bold classic red lips, front view, warm vintage light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-06.jpg"
+    },
+    {
+      "id": "makeup-07",
+      "title": "日系晒伤腮红妆",
+      "color": "橘粉色",
+      "desc": "腮红横扫鼻梁带出晒伤感，橘粉色调活泼可爱。",
+      "tags": {
+        "faceShapes": [
+          "圆脸",
+          "鹅蛋脸",
+          "心形脸"
+        ],
+        "skinTones": [
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "元气",
+          "日系",
+          "可爱"
+        ],
+        "eyeShapes": [
+          "单眼皮",
+          "内双",
+          "双眼皮",
+          "肿眼泡"
+        ],
+        "skinTypes": [
+          "干性",
+          "中性",
+          "混合性"
+        ]
+      },
+      "techNotes": [
+        "橘粉腮红横扫两颊并带过鼻梁",
+        "眼妆减淡，突出腮红",
+        "唇部选橘调水光"
+      ],
+      "tryonPrompt": "日系晒伤腮红妆：橘粉色腮红横扫双颊与鼻梁，清淡眼妆，橘调水光唇，元气可爱",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman, Japanese igari sunburn blush makeup, orange-pink blush across cheeks and nose, minimal eye makeup, glossy orange-tint lips, front view, soft daylight, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-07.jpg"
+    },
+    {
+      "id": "makeup-08",
+      "title": "新娘轻奢钻光妆",
+      "color": "香槟金",
+      "desc": "缎光底妆配细闪眼妆，香槟金提亮，精致有仪式感。",
+      "tags": {
+        "faceShapes": [
+          "鹅蛋脸",
+          "心形脸",
+          "圆脸",
+          "菱形脸",
+          "长脸",
+          "方脸"
+        ],
+        "skinTones": [
+          "冷调",
+          "暖调",
+          "中性"
+        ],
+        "vibes": [
+          "精致",
+          "华丽",
+          "约会"
+        ],
+        "eyeShapes": [
+          "双眼皮",
+          "内双",
+          "单眼皮",
+          "肿眼泡"
+        ],
+        "skinTypes": [
+          "干性",
+          "中性",
+          "混合性",
+          "油性"
+        ]
+      },
+      "techNotes": [
+        "底妆做缎光，颧骨与鼻梁轻扫高光",
+        "眼头与卧蚕点缀香槟细闪",
+        "唇妆豆沙玫瑰色，持久不沾杯"
+      ],
+      "tryonPrompt": "新娘轻奢钻光妆：缎光底妆，香槟细闪眼妆与卧蚕提亮，豆沙玫瑰唇，精致华丽",
+      "genPrompt": "Makeup reference photo: close-up portrait of a young East Asian woman, elegant bridal glam makeup, satin skin, champagne shimmer eyeshadow and inner-corner highlight, rose nude lips, front view, soft luminous light, realistic photography, no text, no watermark",
+      "image": "/styles/makeup/makeup-08.jpg"
+    }
+  ]
+}
